@@ -8,6 +8,7 @@
 ![Denied access](images/Captur%C4%83%20de%20ecran%202026-12-19%20123553.png)
 
 >The resistors present in the images from above are used just as decorations.
+
 >This simulation was designed and tested exclusively on Wokwi.
 
 ## Project Description
