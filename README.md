@@ -10,7 +10,7 @@
 >This simulation was designed and tested exclusively on Wokwi.
 
 ## Project Description
-  This project is powered by an **Arduino Uno**, in which by reading a card on an **RFID RC522** reader, an access barrier controlled by a **servo** will open or remain closed, depending on the message it receives.
+  This project is powered by an **Arduino Uno**, in which by reading a card on a **RFID RC522** reader, an access barrier controlled by a **servo** will open or remain closed, depending on the message it receives.
   The instructions and states of access will be displayed on an **OLED display**.
   
 ## How It Works
