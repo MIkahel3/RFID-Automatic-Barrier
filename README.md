@@ -1,9 +1,11 @@
 # RFID-Automatic-Barrier
 [Wokwi simulation](https://wokwi.com/projects/483309213955677185)
 
-![Neutral state]()
-![Granted access]()
-![Denied access]()
+![Neutral state](images/Captur%C4%83%20de%20ecran%202026-12-19%20123454.png)
+
+![Granted access](images/Captur%C4%83%20de%20ecran%202026-12-19%20123526.png)
+
+![Denied access](images/Captur%C4%83%20de%20ecran%202026-12-19%20123553.png)
 
 >This simulation was designed and tested exclusively on Wokwi.
 
